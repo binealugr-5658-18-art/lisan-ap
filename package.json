@@ -1,0 +1,17 @@
+{
+  "name": "dildiy-deaf-bridge-app",
+  "version": "1.0.0",
+  "description": "Dildiy (ድልድይ) - Offline-first communication, live captions, Media-to-Text, Board-Snap study organizer, and Sound Radar for Deaf and Hard-of-Hearing students in Ethiopia",
+  "private": true,
+  "scripts": {
+    "android:setup": "npx cap add android && node patch-android.mjs && npx cap sync android",
+    "android:sync": "node patch-android.mjs && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}
