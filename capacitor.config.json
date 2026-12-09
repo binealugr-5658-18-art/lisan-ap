@@ -1,0 +1,12 @@
+{
+  "appId": "et.dildiy.deafapp",
+  "appName": "Dildiy ድልድይ",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#080D18",
+    "allowMixedContent": false
+  }
+}
